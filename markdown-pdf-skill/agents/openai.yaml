@@ -1,0 +1,4 @@
+interface:
+  display_name: "Markdown PDF 排版"
+  short_description: "用智能风格、可靠图片处理与跨页检查生成专业 Markdown PDF"
+  default_prompt: "使用 $markdown-pdf-skill 排版这份 Markdown；先询问我是否需要目录，再自动选择合适风格并逐页检查 PDF。"

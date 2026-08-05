@@ -1,0 +1,7 @@
+Markdown>=3.7,<4
+Pygments>=2.18,<3
+WeasyPrint>=66,<69
+matplotlib>=3.9,<4
+PyMuPDF>=1.25,<2
+pypdf>=6,<7
+Pillow>=11,<13
